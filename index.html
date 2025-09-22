@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+</div>
+<div class="video-wrapper">
+<h3>Video con Retardo: <span id="delayDisplay">2</span>s</h3>
+<canvas id="delayedCanvas"></canvas>
+</div>
+</div>
+<div class="controls-container">
+<div class="delay-control">
+<label>
+Ajustar retardo (segundos):
+<span id="delayValue">2</span>
+</label>
+<input type="range" id="delaySlider" min="0" max="10" step="0.5" value="2">
+</div>
+<div class="buttons">
+<button id="startBtn">Comenzar</button>
+<button id="stopBtn" disabled>Detener</button>
+<button id="fullscreenBtn">Pantalla Completa</button>
+</div>
+</div>
+<div class="loading">
+<div class="loader"></div>
+<p>Iniciando cámara y configurando retardos...</p>
+</div>
+<div class="success-message">
+¡Cámara activada correctamente! Ahora puedes ajustar el retardo.
+</div>
+<div id="errorMsg"></div>
+<div class="instructions">
+<h3>Instrucciones de uso:</h3>
+<ol>
+<li>Haz clic en "Comenzar" para activar tu cámara web.</li>
+<li>Asegúrate de permitir el acceso a la cámara cuando tu navegador lo solicite.</li>
+<li>Usa el deslizador para ajustar el retardo entre 0 y 10 segundos.</li>
+<li>Observa la diferencia entre el video en vivo (izquierda) y el video retardado (derecha).</li>
+<li>Usa el botón "Pantalla Completa" para una experiencia más inmersiva.</li>
+<li>Haz clic en "Detener" cuando termines de usar el espejo.</li>
+</ol>
+</div>
+</div>
+
+
+<!-- Overlay para pantalla completa con solo el video retardado -->
+<div id="fullscreen-overlay">
+<div class="fullscreen-delay-info">Retardo: <span id="fullscreen-delay-display">2</span> segundos</div>
+<canvas id="fullscreen-delayed"></canvas>
+</div>
+<button id="exit-fullscreen-btn">✕</button>
+
+
+<script src="script.js" defer></script>
+</body>
+</html>
